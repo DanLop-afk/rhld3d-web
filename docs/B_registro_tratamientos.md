@@ -192,12 +192,12 @@ medidas de seguridad correspondientes.
 
 | Campo | Información |
 |---|---|
-| Responsable | RHLD 3D |
-| NIF ficticio | B00000000 |
+| Responsable | RHLD 3D, S.L. (nombre comercial RHLD 3D) |
+| NIF ficticio | B39847216 |
 | Dirección | Calle de la Impresión 3D, 12, 39300 Torrelavega, Cantabria, España |
 | Correo de contacto | contacto@rhld3d.example |
 | Ejercicio de derechos | privacidad@rhld3d.example |
-| Teléfono ficticio | 000000000 |
+| Teléfono ficticio | 000 742 816 |
 | Delegado de Protección de Datos | No obligatorio según la justificación del bloque A |
 
 ### 3.2. Tratamiento 01 — Consultas y presupuestos

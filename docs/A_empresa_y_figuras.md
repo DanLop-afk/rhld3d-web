@@ -2,9 +2,10 @@
 
 ## 1. Descripción de la empresa
 
-RHLD 3D es una pequeña empresa situada en Torrelavega
-(Cantabria), dedicada a la fabricación de repuestos,
-prototipos y piezas personalizadas mediante impresión 3D.
+RHLD 3D, S.L., cuyo nombre comercial es RHLD 3D, es una
+pequeña empresa situada en Torrelavega (Cantabria),
+dedicada al diseño y fabricación de repuestos, prototipos
+y piezas personalizadas mediante impresión 3D.
 
 Su página web permite mostrar sus servicios, presentar
 trabajos realizados y facilitar la solicitud de presupuestos
