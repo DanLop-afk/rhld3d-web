@@ -1,0 +1,815 @@
+/* ==========================================
+   RHLD 3D - ESTILOS GENERALES
+========================================== */
+
+:root {
+    --fondo: #080e1a;
+    --fondo-secundario: #0e1728;
+    --tarjeta: #111d32;
+    --azul: #3b82f6;
+    --turquesa: #00e5ff;
+    --blanco: #f1f5f9;
+    --gris: #a4b2c8;
+    --borde: #233451;
+    --radio: 16px;
+    --ancho: 1200px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--blanco);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: var(--turquesa);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: white;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:focus-visible {
+    outline: 3px solid var(--turquesa);
+    outline-offset: 5px;
+}
+
+/* ==========================================
+   CABECERA Y NAVEGACIÓN
+========================================== */
+
+.cabecera {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8, 14, 26, 0.95);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--borde);
+}
+
+.navegacion {
+    max-width: var(--ancho);
+    margin: auto;
+    min-height: 82px;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: white;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--turquesa);
+    text-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 28px;
+}
+
+.menu a {
+    color: var(--gris);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: var(--turquesa);
+}
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.boton-principal,
+.boton-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 24px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.boton-principal {
+    background: linear-gradient(120deg, #2563eb, #075e9d);
+    color: white;
+    border: 1px solid #3b82f6;
+    box-shadow: 0 5px 25px rgba(37, 99, 235, 0.25);
+}
+
+.boton-principal:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(0, 180, 255, 0.35);
+    color: white;
+}
+
+.boton-secundario {
+    background: transparent;
+    border: 1px solid var(--turquesa);
+    color: var(--turquesa);
+}
+
+.boton-secundario:hover {
+    background: rgba(0, 229, 255, 0.1);
+    transform: translateY(-3px);
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ==========================================
+   PRESENTACIÓN PRINCIPAL
+========================================== */
+
+.hero {
+    max-width: var(--ancho);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    min-height: 650px;
+    padding: 80px 25px;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        ellipse at 75% 45%,
+        rgba(0, 153, 255, 0.13),
+        transparent 60%
+    );
+    pointer-events: none;
+}
+
+.hero-contenido {
+    position: relative;
+    animation: aparecer 0.8s ease;
+}
+
+.etiqueta {
+    color: var(--turquesa);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 72px);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    background: linear-gradient(90deg, #60a5fa, #00e5ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.descripcion {
+    font-size: 18px;
+    color: var(--gris);
+    max-width: 500px;
+    margin-bottom: 32px;
+}
+
+.hero-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-imagen {
+    position: relative;
+    animation: aparecer 1.2s ease;
+}
+
+.hero-imagen img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 24px;
+    border: 1px solid var(--borde);
+    box-shadow: 0 0 60px rgba(0, 174, 255, 0.15);
+}
+
+/* ==========================================
+   SECCIONES GENERALES
+========================================== */
+
+.seccion {
+    max-width: var(--ancho);
+    margin: auto;
+    padding: 85px 25px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-seccion h2 {
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.25;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+.titulo-seccion > p:not(.etiqueta) {
+    color: var(--gris);
+}
+
+/* ==========================================
+   TARJETAS DE SERVICIOS
+========================================== */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    padding: 35px;
+    background: linear-gradient(
+        145deg,
+        var(--tarjeta),
+        var(--fondo-secundario)
+    );
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    transition: all 0.35s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    border-color: var(--turquesa);
+    box-shadow: 0 10px 35px rgba(0, 229, 255, 0.10);
+}
+
+.numero {
+    display: block;
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--turquesa);
+    margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    color: var(--gris);
+}
+
+/* ==========================================
+   GALERÍA DE TRABAJOS
+========================================== */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.galeria figure {
+    overflow: hidden;
+    border-radius: var(--radio);
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+    transition: all 0.35s ease;
+}
+
+.galeria figure:hover {
+    border-color: var(--turquesa);
+    transform: translateY(-5px);
+}
+
+.galeria img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.galeria figure:hover img {
+    transform: scale(1.05);
+}
+
+.galeria figcaption {
+    position: relative;
+    padding: 20px;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    background: var(--tarjeta);
+}
+
+/* ==========================================
+   NOSOTROS
+========================================== */
+
+.nosotros {
+    max-width: 900px;
+    text-align: center;
+}
+
+.nosotros .titulo-seccion {
+    margin-bottom: 25px;
+}
+
+.nosotros > p {
+    color: var(--gris);
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+/* ==========================================
+   FORMULARIO DE CONTACTO
+========================================== */
+
+.contacto {
+    max-width: 850px;
+}
+
+#formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    background: var(--fondo-secundario);
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+#formulario-contacto label {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+#formulario-contacto input:not([type="checkbox"]),
+#formulario-contacto textarea {
+    width: 100%;
+    background: var(--fondo);
+    color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 22px;
+    font-family: inherit;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+#formulario-contacto textarea {
+    resize: vertical;
+}
+
+#formulario-contacto input:focus,
+#formulario-contacto textarea:focus {
+    border-color: var(--turquesa);
+    outline: 2px solid rgba(0, 229, 255, 0.25);
+}
+
+.informacion-privacidad {
+    background-color: #0a1322;
+    border-left: 3px solid var(--turquesa);
+    padding: 20px;
+    margin: 5px 0 25px;
+    border-radius: 7px;
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.informacion-privacidad h3 {
+    color: var(--blanco);
+    margin-bottom: 12px;
+}
+
+.informacion-privacidad p {
+    margin-bottom: 7px;
+}
+
+.casilla {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.casilla input {
+    width: 19px;
+    height: 19px;
+    margin-top: 4px;
+    accent-color: var(--turquesa);
+    flex-shrink: 0;
+}
+
+.aviso-academico {
+    color: var(--gris);
+    font-size: 13px;
+    margin: 14px 0 20px;
+}
+
+#resultado-formulario {
+    margin-top: 18px;
+    color: var(--turquesa);
+    font-weight: 600;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+
+.pie {
+    background: #060b14;
+    border-top: 1px solid var(--borde);
+    margin-top: 60px;
+    padding: 50px 25px 20px;
+}
+
+.pie-contenido {
+    max-width: var(--ancho);
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.pie-contenido p {
+    color: var(--gris);
+    margin-top: 8px;
+}
+
+.enlaces-legales {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.enlaces-legales a,
+.enlaces-legales button {
+    background: none;
+    color: var(--gris);
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.enlaces-legales a:hover,
+.enlaces-legales button:hover {
+    color: var(--turquesa);
+}
+
+.copyright {
+    text-align: center;
+    color: var(--gris);
+    font-size: 13px;
+    border-top: 1px solid var(--borde);
+    padding-top: 20px;
+    margin-top: 35px;
+}
+
+/* ==========================================
+   BANNER DE COOKIES
+========================================== */
+
+.banner-cookies {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(94%, 850px);
+    padding: 28px;
+    background: #101d31;
+    border: 1px solid #3676ac;
+    border-radius: var(--radio);
+    z-index: 1000;
+    box-shadow: 0 10px 60px rgba(0, 0, 0, 0.6);
+}
+
+.banner-cookies h2 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.banner-cookies p {
+    color: var(--gris);
+    margin-bottom: 10px;
+}
+
+.acciones-cookies {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.acciones-cookies button {
+    flex: 1;
+    padding: 13px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--turquesa);
+    color: var(--blanco);
+    background: #132d48;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.acciones-cookies button:hover {
+    background: #1d4567;
+}
+
+/* ==========================================
+   PÁGINAS LEGALES
+========================================== */
+
+.pagina-legal {
+    max-width: 950px;
+    margin: auto;
+    padding: 70px 25px;
+    overflow-wrap: anywhere;
+}
+
+.pagina-legal h1 {
+    font-size: clamp(35px, 5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.pagina-legal h2 {
+    margin-top: 35px;
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: var(--turquesa);
+}
+
+.pagina-legal h3 {
+    margin: 25px 0 10px;
+}
+
+.pagina-legal p,
+.pagina-legal li {
+    color: var(--gris);
+    margin-bottom: 12px;
+}
+
+.pagina-legal ul,
+.pagina-legal ol {
+    padding-left: 28px;
+}
+
+.pagina-legal table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 15px;
+}
+
+.pagina-legal th,
+.pagina-legal td {
+    border: 1px solid var(--borde);
+    text-align: left;
+    padding: 14px;
+    vertical-align: top;
+}
+
+.pagina-legal th {
+    background: #142a46;
+    color: white;
+}
+
+.pagina-legal td {
+    color: var(--gris);
+}
+
+.pagina-legal tr:nth-child(even) {
+    background: var(--fondo-secundario);
+}
+
+/* ==========================================
+   ANIMACIONES
+========================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   DISEÑO RESPONSIVE
+========================================== */
+
+@media (max-width: 950px) {
+
+    .navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        min-height: auto;
+        padding-top: 60px;
+    }
+
+    .hero-botones {
+        justify-content: center;
+    }
+
+    .descripcion {
+        margin: 0 auto 30px;
+    }
+
+    .hero-imagen {
+        max-width: 550px;
+        margin: auto;
+        width: 100%;
+    }
+
+    .tarjetas,
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .enlaces-legales {
+        justify-content: center;
+    }
+
+    .pie-contenido {
+        justify-content: center;
+        text-align: center;
+    }
+
+    html {
+        scroll-padding-top: 200px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .navegacion > .boton-principal {
+        display: none;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .seccion {
+        padding: 55px 20px;
+    }
+
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    #formulario-contacto {
+        padding: 22px;
+    }
+
+    .acciones-cookies {
+        flex-direction: column;
+    }
+
+    .banner-cookies {
+        max-height: 85vh;
+        overflow-y: auto;
+        padding: 20px;
+    }
+
+    .pagina-legal table {
+        display: block;
+        overflow-x: auto;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+/* ==========================================
+   MEJORA DE TABLAS LEGALES
+========================================== */
+
+.pagina-legal table {
+    width: 100%;
+    table-layout: auto;
+}
+
+.pagina-legal th,
+.pagina-legal td {
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+.pagina-legal th {
+    white-space: nowrap;
+}
+
+.pagina-legal td:first-child {
+    white-space: nowrap;
+}
+
+.pagina-legal th,
+.pagina-legal td {
+    padding: 12px;
+}

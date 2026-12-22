@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RHLD 3D | Impresión 3D en Cantabria</title>
+
+    <meta name="description"
+          content="Fabricación de piezas personalizadas, repuestos
+          y prototipos mediante impresión 3D en Torrelavega, Cantabria.">
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <script src="js/consentimiento.js" defer></script>
+    <script src="js/formulario.js" defer></script>
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="cabecera">
+        <nav class="navegacion">
+            <a href="index.html" class="logo">
+                RHLD <span>3D</span>
+            </a>
+
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <a href="#contacto" class="boton-principal">
+                Solicitar presupuesto
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section id="inicio" class="hero">
+            <div class="hero-contenido">
+
+                <p class="etiqueta">
+                    IMPRESIÓN 3D · CANTABRIA
+                </p>
+
+                <h1>
+                    Convertimos tus ideas en
+                    <span>piezas reales.</span>
+                </h1>
+
+                <p class="descripcion">
+                    Diseñamos y fabricamos repuestos, prototipos
+                    y piezas personalizadas mediante impresión 3D
+                    en Torrelavega.
+                </p>
+
+                <div class="hero-botones">
+                    <a href="#contacto" class="boton-principal">
+                        Solicitar presupuesto
+                    </a>
+
+                    <a href="#galeria" class="boton-secundario">
+                        Ver trabajos
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-imagen">
+                <img src="img/impresora-3d.png"
+                     alt="Impresora 3D fabricando una pieza personalizada">
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="seccion">
+            <div class="titulo-seccion">
+                <p class="etiqueta">NUESTROS SERVICIOS</p>
+                <h2>Soluciones de impresión 3D</h2>
+            </div>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <span class="numero">01</span>
+                    <h3>Piezas personalizadas</h3>
+                    <p>
+                        Fabricamos componentes adaptados a las
+                        dimensiones y necesidades de cada cliente.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="numero">02</span>
+                    <h3>Repuestos</h3>
+                    <p>
+                        Reproducimos piezas difíciles de encontrar
+                        para reparar objetos y prolongar su vida útil.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="numero">03</span>
+                    <h3>Prototipos</h3>
+                    <p>
+                        Creamos modelos físicos para comprobar
+                        diseños antes de su fabricación definitiva.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section id="galeria" class="seccion">
+            <div class="titulo-seccion">
+                <p class="etiqueta">GALERÍA</p>
+                <h2>Ejemplos de nuestros trabajos</h2>
+            </div>
+
+            <div class="galeria">
+
+                <figure>
+                    <img src="img/engranajes.png"
+                         alt="Engranajes fabricados mediante impresión 3D"
+                         loading="lazy">
+                    <figcaption>Engranajes y repuestos</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="img/prototipo.png"
+                         alt="Prototipo de una pieza industrial"
+                         loading="lazy">
+                    <figcaption>Prototipos funcionales</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="img/personalizado.png "
+                         alt="Pieza personalizada impresa en 3D"
+                         loading="lazy">
+                    <figcaption>Diseños personalizados</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- NOSOTROS -->
+        <section id="nosotros" class="seccion nosotros">
+
+            <div class="titulo-seccion">
+                <p class="etiqueta">SOBRE NOSOTROS</p>
+                <h2>RHLD 3D</h2>
+            </div>
+
+            <p>
+                Somos una pequeña empresa ubicada en Torrelavega,
+                Cantabria, especializada en la fabricación de
+                piezas mediante impresión 3D.
+            </p>
+
+            <p>
+                Trabajamos con particulares, talleres y empresas
+                que necesitan soluciones personalizadas,
+                desde pequeños repuestos hasta prototipos
+                para nuevos productos.
+            </p>
+
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section id="contacto" class="seccion contacto">
+
+            <div class="titulo-seccion">
+                <p class="etiqueta">CONTACTO</p>
+                <h2>Solicita tu presupuesto</h2>
+                <p>Cuéntanos qué pieza necesitas fabricar.</p>
+            </div>
+
+            <form id="formulario-contacto"
+                  method="post" autocomplete="off">
+
+                <label for="nombre">Nombre</label>
+                <input type="text"
+                       id="nombre"
+                       required
+                       minlength="2"
+                       maxlength="50"
+                       placeholder="Introduce tu nombre">
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email"
+                       id="correo"
+                       required
+                       maxlength="150"
+                       placeholder="nombre@ejemplo.com">
+
+                <label for="mensaje">Descripción de la pieza</label>
+                <textarea id="mensaje"
+                          rows="6"
+                          required
+                          minlength="10"
+                          maxlength="1000"
+                          placeholder="Describe la pieza que necesitas..."></textarea>
+
+                <div class="informacion-privacidad">
+
+                    <h3>Información básica de protección de datos</h3>
+
+                    <p><strong>Responsable:</strong> RHLD 3D, S.L.</p>
+
+                    <p><strong>Finalidad:</strong>
+                        Atender consultas y elaborar presupuestos.
+                    </p>
+
+                    <p><strong>Legitimación:</strong>
+                        Consentimiento para consultas generales
+                        y medidas precontractuales para presupuestos.
+                    </p>
+
+                    <p><strong>Destinatarios:</strong>
+                        No se comunican datos a terceros.
+                        La información introducida se valida
+                        únicamente en el navegador.
+                    </p>
+
+                    <p><strong>Derechos:</strong>
+                        Acceso, rectificación, supresión, oposición,
+                        limitación y portabilidad cuando corresponda.
+                    </p>
+
+                    <p>
+                        Más información en nuestra
+                        <a href="privacidad.html">
+                            política de privacidad
+                        </a>.
+                    </p>
+
+                </div>
+
+                <label class="casilla" for="privacidad">
+                    <input type="checkbox"
+                           id="privacidad"
+                           required>
+
+                    <span>
+                        He leído y acepto la
+                        <a href="privacidad.html">
+                            política de privacidad
+                        </a>.
+                    </span>
+                </label>
+
+                <p class="aviso-academico">
+                    Formulario de demostración. Los datos introducidos
+                    no se envían ni se almacenan.
+                </p>
+
+                <button type="submit"
+                        class="boton-principal"
+                        disabled>
+                    Solicitar presupuesto
+                </button>
+
+                <p id="resultado-formulario"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <div class="pie-contenido">
+
+            <div>
+                <a href="index.html" class="logo">
+                    RHLD <span>3D</span>
+                </a>
+
+                <p>Impresión 3D en Torrelavega, Cantabria.</p>
+            </div>
+
+            <div class="enlaces-legales">
+                <a href="aviso-legal.html">Aviso legal</a>
+                <a href="privacidad.html">Política de privacidad</a>
+                <a href="cookies.html">Política de cookies</a>
+
+                <button type="button" id="configurar-cookies">
+                    Configurar cookies
+                </button>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 RHLD 3D, S.L. · Todos los derechos reservados.
+            Proyecto académico de ASIR.
+        </p>
+
+    </footer>
+
+    <!-- BANNER DE COOKIES -->
+    <aside id="banner-cookies"
+           class="banner-cookies"
+           aria-label="Preferencias de cookies"
+           hidden>
+
+        <h2>Tu privacidad es importante</h2>
+
+        <p>
+            Utilizamos cookies propias para recordar tus
+            preferencias de privacidad y, con tu consentimiento,
+            activar una cookie opcional de analítica.
+            Puedes aceptar o rechazar las cookies opcionales
+            en cualquier momento.
+        </p>
+
+        <a href="cookies.html">Consultar política de cookies</a>
+
+        <div class="acciones-cookies">
+
+            <button type="button" id="aceptar-cookies">
+                Aceptar
+            </button>
+
+            <button type="button" id="rechazar-cookies">
+                Rechazar
+            </button>
+
+        </div>
+
+    </aside>
+
+</body>
+</html>
