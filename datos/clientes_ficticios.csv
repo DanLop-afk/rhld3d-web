@@ -1,0 +1,16 @@
+id_cliente,nombre,apellidos,correo,telefono,direccion_envio
+1,Alejandro,Modelo Uno,cliente01@example.com,000000001,Calle Prototipo 1 Torrelavega
+2,Lucia,Modelo Dos,cliente02@example.com,000000002,Avenida Filamento 2 Santander
+3,Carlos,Modelo Tres,cliente03@example.com,,
+4,Andrea,Modelo Cuatro,cliente04@example.com,000000004,Calle Impresion 4 Polanco
+5,Javier,Modelo Cinco,cliente05@example.com,,
+6,Sofia,Modelo Seis,cliente06@example.com,000000006,Calle Bobina 6 Torrelavega
+7,Daniela,Modelo Siete,cliente07@example.com,,Avenida Resina 7 Santander
+8,Miguel,Modelo Ocho,cliente08@example.com,000000008,
+9,Valeria,Modelo Nueve,cliente09@example.com,,Calle Engranaje 9 Suances
+10,Diego,Modelo Diez,cliente10@example.com,000000010,Calle Extrusor 10 Cartes
+11,Laura,Modelo Once,cliente11@example.com,,
+12,Fernando,Modelo Doce,cliente12@example.com,000000012,Calle Boquilla 12 Torrelavega
+13,Elena,Modelo Trece,cliente13@example.com,,
+14,Adrian,Modelo Catorce,cliente14@example.com,000000014,Avenida Impresora 14 Santander
+15,Paula,Modelo Quince,cliente15@example.com,,
