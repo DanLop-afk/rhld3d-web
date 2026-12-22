@@ -151,7 +151,41 @@ El usuario podrá modificar o retirar su consentimiento
 desde la configuración de cookies disponible en el
 pie de página.
 
-### 2.7. Datos que no necesitamos recopilar
+### 2.7. Gestión de solicitudes de ejercicio de derechos
+
+RHLD 3D podrá recibir solicitudes relacionadas con
+el ejercicio de los derechos de protección de datos
+de sus clientes y usuarios.
+
+Para gestionar estas solicitudes será necesario tratar
+determinados datos personales que permitan identificar
+al interesado, comprobar su identidad y documentar
+las actuaciones realizadas.
+
+| Dato personal | Finalidad |
+| --- | --- |
+| Nombre y apellidos | Identificar al solicitante |
+| Correo electrónico | Recibir solicitudes y comunicar respuestas |
+| Identificador de cliente | Localizar los registros correspondientes |
+| Identificador de expediente | Realizar el seguimiento de la solicitud |
+| Derecho solicitado | Determinar el procedimiento aplicable |
+| Fecha de recepción | Controlar los plazos legales |
+| Información de verificación | Comprobar la identidad cuando resulte necesario |
+| Contenido de la solicitud | Analizar la petición del interesado |
+| Fecha de resolución | Acreditar el cumplimiento de los plazos |
+| Respuesta proporcionada | Documentar la resolución del expediente |
+
+La documentación identificativa adicional únicamente
+se solicitará cuando existan dudas razonables sobre
+la identidad del interesado.
+
+El acceso a esta información estará restringido
+al personal expresamente autorizado.
+
+El procedimiento completo se encuentra documentado
+en el [bloque G. Ejercicio de derechos](G_ejercicio_derechos.md).
+
+### 2.8. Datos que no necesitamos recopilar
 
 Para desarrollar la actividad prevista de RHLD 3D
 no necesitamos solicitar los siguientes datos:
@@ -213,7 +247,7 @@ medidas de seguridad correspondientes.
 | Encargados previstos | AWS y CuatroSistemas cuando gestionen los datos por cuenta de RHLD 3D |
 | Transferencias internacionales | No previstas para las solicitudes en el escenario académico. Se verificarán las condiciones de los proveedores antes del despliegue real |
 | Conservación | Hasta 12 meses desde el primer contacto si no se formaliza un pedido y los datos siguen siendo necesarios |
-| Medidas de seguridad | HTTPS, validación de campos, control de acceso y eliminación periódica |
+| Medidas de seguridad | HTTPS, validación de campos en navegador y servidor en la versión operativa, acceso restringido por roles y eliminación periódica de solicitudes. |
 
 El formulario de GitHub Pages únicamente realizará
 una simulación y no almacenará solicitudes reales.
@@ -231,7 +265,7 @@ una simulación y no almacenará solicitudes reales.
 | Encargados previstos | AWS y CuatroSistemas según los servicios prestados |
 | Transferencias internacionales | No previstas bajo el supuesto de alojamiento europeo, pendiente de verificar accesos y subencargados |
 | Conservación | Durante la relación contractual y posteriormente durante los plazos aplicables a posibles responsabilidades y obligaciones legales |
-| Medidas de seguridad | Permisos por roles, cifrado, autenticación multifactor y copias de seguridad |
+| Medidas de seguridad | Control de acceso por roles, autenticación multifactor administrativa, cifrado de volúmenes EBS, aislamiento de MariaDB y copias de seguridad diarias. |
 
 ### 3.4. Tratamiento 03 — Facturación y contabilidad
 
@@ -246,7 +280,7 @@ una simulación y no almacenará solicitudes reales.
 | Encargados previstos | Proveedores que alojen o administren el sistema de facturación por cuenta de RHLD 3D |
 | Transferencias internacionales | No previstas en el supuesto académico |
 | Conservación | Seis años desde el último asiento contable para la documentación mercantil, conforme al artículo 30 del Código de Comercio, salvo otros plazos aplicables |
-| Medidas de seguridad | Acceso restringido, cifrado, copias de seguridad y registro de accesos |
+| Medidas de seguridad | Acceso restringido al personal autorizado de contabilidad, cifrado de almacenamiento, registro de accesos y copias de seguridad protegidas. |
 
 ### 3.5. Tratamiento 04 — Administración de usuarios
 
@@ -261,7 +295,7 @@ una simulación y no almacenará solicitudes reales.
 | Encargados previstos | AWS y CuatroSistemas |
 | Transferencias internacionales | Se revisarán las condiciones de los servicios cloud y los accesos desde terceros países |
 | Conservación | Durante la vigencia de la autorización. Las cuentas se desactivarán al finalizar el acceso autorizado |
-| Medidas de seguridad | MFA, cuentas individuales, contraseñas robustas y mínimo privilegio |
+| Medidas de seguridad | Cuentas individuales, autenticación multifactor, claves SSH para administración del servidor, mínimo privilegio, revisión trimestral y revocación de accesos. |
 
 El proyecto contempla cuatro cuentas administrativas
 individuales de WordPress.
@@ -284,7 +318,7 @@ para administrar la infraestructura.
 | Encargados previstos | AWS y CuatroSistemas |
 | Transferencias internacionales | Se comprobarán las regiones utilizadas, los accesos remotos y las condiciones contractuales |
 | Conservación | 90 días como política interna propuesta, salvo incidentes que justifiquen su conservación adicional |
-| Medidas de seguridad | CloudWatch, restricciones de acceso, rotación de registros y alertas de seguridad |
+| Medidas de seguridad | Centralización de registros en Amazon CloudWatch, acceso restringido, alertas de seguridad, rotación y conservación ordinaria de 90 días en AWS. |
 
 Durante la publicación actual, GitHub Pages registra
 las direcciones IP de los visitantes con fines de seguridad.
@@ -307,14 +341,45 @@ a nuestra futura infraestructura administrada en AWS.
 | Encargados previstos | AWS y CuatroSistemas |
 | Transferencias internacionales | Se prevé utilizar una región europea de Amazon S3, verificando los accesos y subencargados |
 | Conservación | Copias diarias con una rotación propuesta de 30 días |
-| Medidas de seguridad | Cifrado, almacenamiento en S3, permisos IAM, bloqueo del acceso público y pruebas de restauración |
+| Medidas de seguridad | Copias diarias cifradas en Amazon S3, bloqueo del acceso público, permisos IAM, versionado, rotación de 30 días y pruebas mensuales de restauración. |
 
 En caso de restaurar una copia de seguridad,
 comprobaremos que los datos previamente eliminados
 o sujetos a restricciones no vuelvan a utilizarse
 de forma indebida.
 
-### 3.8. Consideraciones sobre la analítica web
+### 3.8. Tratamiento 07 - Gestión del ejercicio de derechos
+
+| Campo | Descripción |
+| --- | --- |
+| Finalidad | Recibir, verificar, tramitar y responder solicitudes de ejercicio de derechos de protección de datos |
+| Base jurídica | Cumplimiento de obligaciones legales (art. 6.1.c y arts. 12 a 22 del RGPD) |
+| Categorías de interesados | Clientes, potenciales clientes, usuarios y representantes autorizados |
+| Categorías de datos | Nombre, apellidos, correo electrónico, identificador de cliente, información de verificación, solicitudes, expedientes y respuestas |
+| Procedencia | Información facilitada por el interesado, representantes autorizados y registros internos |
+| Destinatarios | Personal autorizado de RHLD 3D y autoridades competentes cuando exista obligación legal |
+| Encargados previstos | CuatroSistemas y AWS cuando intervengan en el tratamiento por cuenta de RHLD 3D |
+| Transferencias internacionales | No previstas inicialmente. Se verificarán las condiciones contractuales, regiones y accesos de los proveedores |
+| Conservación | Durante la tramitación de la solicitud y posteriormente durante los plazos necesarios para acreditar el cumplimiento y atender posibles responsabilidades |
+| Medidas de seguridad | Verificación de identidad, acceso restringido por roles, cifrado, registro de actuaciones, comunicaciones seguras y eliminación controlada |
+
+La gestión de las solicitudes se realizará conforme
+al procedimiento establecido en el bloque G.
+
+Se garantizará que la información facilitada al solicitante
+corresponda exclusivamente a los datos que tenga derecho
+a recibir, protegiendo los derechos y libertades de terceros.
+
+Cuando sea necesario recuperar información desde
+una copia de seguridad, se utilizará un entorno controlado
+y se aplicarán las restricciones de acceso correspondientes.
+
+Documentación relacionada:
+
+- [G. Ejercicio de derechos](G_ejercicio_derechos.md)
+- [H. Seguridad y normas de gestión](H_seguridad.md)
+
+### 3.9. Consideraciones sobre la analítica web
 
 Durante la práctica utilizaremos una cookie de analítica
 simulada, sin enviar información a proveedores externos
@@ -329,7 +394,7 @@ recogidos, el consentimiento, los destinatarios,
 los plazos de conservación y las posibles transferencias
 internacionales.
 
-### 3.9. Transferencias internacionales
+### 3.10. Transferencias internacionales
 
 Para el futuro despliegue de la infraestructura,
 seleccionaremos inicialmente una región de AWS
@@ -349,7 +414,7 @@ del capítulo V del RGPD (artículos 44 a 49).
 La elección de una región europea no garantiza por sí sola
 la ausencia de transferencias internacionales.
 
-### 3.10. Revisión del registro
+### 3.11. Revisión del registro
 
 Revisaremos el registro de actividades de tratamiento
 cuando se produzcan cambios en los servicios, proveedores,
@@ -363,7 +428,7 @@ identificados.
 Las medidas técnicas y organizativas se desarrollarán
 con mayor detalle en el bloque H.
 
-### 3.11. Fuentes consultadas
+### 3.12. Fuentes consultadas
 
 - [Reglamento General de Protección de Datos](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0679)
 - [Código de Comercio](https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627)
